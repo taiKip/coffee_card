@@ -1,4 +1,6 @@
+import 'package:coffee_card/coffee_prefs.dart';
 import 'package:flutter/material.dart';
+
 class Home extends StatelessWidget {
   const Home({super.key});
 
@@ -6,11 +8,35 @@ class Home extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('My Coffee Id'),
+        title: const Text(
+          'My Coffee Id',
+          style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
+        ),
         backgroundColor: Colors.brown[700],
         centerTitle: true,
       ),
-      body: const Text('hello'),
+      body: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Container(
+            padding: const EdgeInsets.all(20),
+            color: Colors.brown[200],
+            child: const Text('How I like my coffee...'),
+          ),
+          Container(
+            padding: const EdgeInsets.all(20),
+            color: Colors.brown[100],
+            child: const CoffeePrefs(),
+          ),
+          Expanded(
+            child: Image.asset(
+              'assets/img/coffee_bg.jpg',
+              fit: BoxFit.fitWidth,
+              alignment: Alignment.bottomCenter,
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

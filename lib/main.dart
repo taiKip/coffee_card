@@ -2,7 +2,7 @@ import 'package:coffee_card/home.dart';
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(MaterialApp(home: const Sandbox()));
+  runApp(MaterialApp(home: const Home()));
 }
 
 class Sandbox extends StatelessWidget {
@@ -15,11 +15,13 @@ class Sandbox extends StatelessWidget {
         title: const Text('Sandbox'),
         backgroundColor: Colors.grey,
       ),
-      body: Column(
+      body: Row(
+        mainAxisAlignment: MainAxisAlignment.center,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Container(width: 100, color: Colors.red, child: Text('one')),
-          Container(width: 200, color: Colors.green, child: Text('two')),
-          Container(width: 300, color: Colors.blue, child: Text('three')),
+          Container(height: 100, color: Colors.red, child: Text('one')),
+          Container(height: 200, color: Colors.green, child: Text('two')),
+          Container(height: 300, color: Colors.blue, child: Text('three')),
         ],
       ),
     );
