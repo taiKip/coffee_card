@@ -1,4 +1,5 @@
 import 'package:coffee_card/coffee_prefs.dart';
+import 'package:coffee_card/styled_body_text.dart';
 import 'package:flutter/material.dart';
 
 class Home extends StatelessWidget {
@@ -21,7 +22,7 @@ class Home extends StatelessWidget {
           Container(
             padding: const EdgeInsets.all(20),
             color: Colors.brown[200],
-            child: const Text('How I like my coffee...'),
+            child: const StyledBodyText('How I like my coffee...'),
           ),
           Container(
             padding: const EdgeInsets.all(20),
